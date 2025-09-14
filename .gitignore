@@ -1,0 +1,6 @@
+.workspace-root
+compile_commands.json
+notes.md
+.vscode
+.fleet
+.cache

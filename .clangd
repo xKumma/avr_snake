@@ -1,0 +1,16 @@
+CompileFlags:
+  # Tell clangd where the DB lives (relative to this file)
+  CompilationDatabase: snake_matrix
+
+  # Make clangd treat the command as if invoked via avr-gcc
+  Compiler: /home/plamen/.platformio/packages/toolchain-atmelavr/bin/avr-gcc
+
+  # Prefer headers reported by the compiler driver
+  BuiltinHeaders: QueryDriver
+
+  Add:
+    - -mmcu=atmega328p
+    - -DF_CPU=16000000UL
+    - --target=avr
+    - -D__AVR_ATmega328P__
+    
